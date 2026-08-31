@@ -1,0 +1,15 @@
+{
+  "ancestry": [],
+  "bundle": {
+    "name": "macos-bizops",
+    "platform": "local"
+  },
+  "lineage": [],
+  "manifest_sha256": "88c0b6764d039993c6f4dd080dc413dde1ed13e1ed542c7feeaa406de78555de",
+  "origin_id": "31bfa93c-fe20-4988-b019-f8186684e88e",
+  "schema_version": 1,
+  "seed_id": "361bbf50-c13b-5d54-bd74-c95875f3c6c1",
+  "signature": null,
+  "source_commit": "094ebd5d42701f4b20b7a6c1851fd8661b985cba",
+  "source_date": "2026-08-31T13:00:53-07:00"
+}
